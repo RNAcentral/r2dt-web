@@ -47,5 +47,8 @@
   "dependencies": {
     "save-svg-as-png": "^1.4.17",
     "svg-pan-zoom": "^3.6.2"
+  },
+  "overrides": {
+    "parse5": "^8.1.1"
   }
 }
